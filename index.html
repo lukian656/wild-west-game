@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Дикий Захід — пригодницька гра на Unity. Салуни, дуелі, золото та нескінченні прерії.">
+  <title>Дикий Захід — Офіційний сайт гри</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="dust-overlay" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">
+      <i class="fa-solid fa-compass icon icon--logo" aria-hidden="true"></i>
+      <span>Дикий Захід</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about"><i class="fa-solid fa-hat-cowboy icon icon--nav" aria-hidden="true"></i>Про гру</a></li>
+      <li><a href="#features"><i class="fa-solid fa-compass icon icon--nav" aria-hidden="true"></i>Особливості</a></li>
+      <li><a href="#gallery"><i class="fa-solid fa-mug-saucer icon icon--nav" aria-hidden="true"></i>Галерея</a></li>
+      <li><a href="#download" class="nav__cta"><i class="fa-solid fa-gun icon icon--nav" aria-hidden="true"></i>Грати</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="hero__sky"></div>
+    <div class="hero__stars" aria-hidden="true"></div>
+    <div class="hero__sun"></div>
+    <div class="hero__mountains"></div>
+    <div class="hero__ground"></div>
+    <div class="hero__tumbleweed" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__badge">
+        <i class="fa-brands fa-unity icon icon--badge-sm" aria-hidden="true"></i>
+        Unity Game · 2026
+      </p>
+      <h1 class="hero__title">
+        <span class="hero__title-line">Дикий</span>
+        <span class="hero__title-line hero__title-line--accent">Захід</span>
+      </h1>
+      <p class="hero__tagline">Saddle up. Draw fast. Rule the frontier.</p>
+      <div class="hero__actions">
+        <a href="#download" class="btn btn--primary">
+          <i class="fa-solid fa-download icon" aria-hidden="true"></i>
+          Завантажити гру
+        </a>
+        <a href="#about" class="btn btn--ghost">
+          <i class="fa-solid fa-circle-play icon" aria-hidden="true"></i>
+          Дізнатись більше
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-icon">
+            <i class="fa-solid fa-location-dot icon" aria-hidden="true"></i>
+          </div>
+          <span class="hero__stat-num">50+</span>
+          <span class="hero__stat-label">локацій</span>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-icon">
+            <i class="fa-solid fa-mountain icon" aria-hidden="true"></i>
+          </div>
+          <span class="hero__stat-num">∞</span>
+          <span class="hero__stat-label">пригод</span>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-icon">
+            <i class="fa-solid fa-crown icon" aria-hidden="true"></i>
+          </div>
+          <span class="hero__stat-num">1</span>
+          <span class="hero__stat-label">легенда — ти</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <i class="fa-solid fa-horse-head icon icon--scroll" aria-hidden="true"></i>
+      <span>Прокрути вниз</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="divider" aria-hidden="true">
+      <i class="fa-solid fa-star icon divider__icon"></i>
+    </div>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <span class="section__label">
+              <i class="fa-solid fa-hat-cowboy icon icon--label" aria-hidden="true"></i>
+              Про гру
+            </span>
+            <h2 class="section__title">Прерії чекають<br>на свого героя</h2>
+            <p class="about__lead">
+              <strong>Дикий Захід</strong> — це пригодницька action-RPG, створена на Unity.
+              Досліджуй безмежні пустелі, торгуй у салунах, полюй на злочинців
+              і будуй свою легенду на краю цивілізації.
+            </p>
+            <p>
+              Кожне рішення має наслідки: допоможи шерифу — станеш героєм міста,
+              приєднайся до банди — отримаєш золото, але втратиш честь.
+              Світ живе без тебе, але змінюється завдяки тобі.
+            </p>
+            <ul class="about__list">
+              <li>
+                <span class="about__list-icon"><i class="fa-solid fa-wind icon" aria-hidden="true"></i></span>
+                Відкритий світ з динамічною погодою
+              </li>
+              <li>
+                <span class="about__list-icon"><i class="fa-solid fa-medal icon" aria-hidden="true"></i></span>
+                Система репутації та моральних виборів
+              </li>
+              <li>
+                <span class="about__list-icon"><i class="fa-solid fa-gun icon" aria-hidden="true"></i></span>
+                Реалістичні перестрілки та кінні перегони
+              </li>
+            </ul>
+          </div>
+          <div class="about__visual reveal">
+            <div class="about__card">
+              <div class="icon-ring">
+                <i class="fa-solid fa-hat-cowboy icon icon--lg" aria-hidden="true"></i>
+              </div>
+              <h3>Твоя історія</h3>
+              <p>Створи ковбоя мрії — від шляхетного мисливця за головами до легендарного outlaw.</p>
+            </div>
+            <div class="about__card about__card--offset">
+              <div class="icon-ring icon-ring--red">
+                <i class="fa-solid fa-gun icon icon--lg" aria-hidden="true"></i>
+              </div>
+              <h3>Епічні дуелі</h3>
+              <p>На високому півні — один постріл вирішує все. Тренуй рефлекси та нерв сталі.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <i class="fa-solid fa-gun icon divider__icon"></i>
+    </div>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">
+            <i class="fa-solid fa-compass icon icon--label" aria-hidden="true"></i>
+            Особливості
+          </span>
+          <h2 class="section__title">Що робить гру особливою</h2>
+        </div>
+        <div class="features__grid">
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-solid fa-map icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Відкритий світ</h3>
+            <p>Пустелі, каньйони, примарні містечка та золоті шахти — все доступно з першої хвилини.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-solid fa-horse icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Кінні перегони</h3>
+            <p>Осідлай найкращого скакуна на прерії. Перегони, переслідування та кінна стрілянина.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-solid fa-coins icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Торгівля &amp; крафт</h3>
+            <p>Купуй, продавай, покращуй зброю. Кожен патрон на вагу золота на Дикому Заході.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-solid fa-star icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Репутація</h3>
+            <p>Міста пам'ятають твої вчинки. Герой або злодій — репутація відкриває нові шляхи.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-solid fa-sun icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Динамічна погода</h3>
+            <p>Палюче сонце, піщані бурі та нічні шторми — атмосфера, що дихає.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="icon-ring">
+              <i class="fa-brands fa-unity icon icon--lg" aria-hidden="true"></i>
+            </div>
+            <h3>Unity Engine</h3>
+            <p>Створено на потужному рушії Unity — плавна графіка та оптимізація для ПК.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <i class="fa-solid fa-mug-saucer icon divider__icon"></i>
+    </div>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">
+            <i class="fa-solid fa-images icon icon--label" aria-hidden="true"></i>
+            Галерея
+          </span>
+          <h2 class="section__title">Кадри з прерій</h2>
+        </div>
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--wide reveal">
+            <div class="gallery__scene gallery__scene--saloon" style="--hue: 25">
+              <i class="fa-solid fa-mug-saucer gallery__scene-icon" aria-hidden="true"></i>
+              <span>Салун «Золотий Revolver»</span>
+            </div>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__scene gallery__scene--canyon" style="--hue: 35">
+              <i class="fa-solid fa-mountain-sun gallery__scene-icon" aria-hidden="true"></i>
+              <span>Каньйон на заході</span>
+            </div>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__scene gallery__scene--duel" style="--hue: 15">
+              <i class="fa-solid fa-gun gallery__scene-icon" aria-hidden="true"></i>
+              <span>Дуель на високому півні</span>
+            </div>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="gallery__scene gallery__scene--town" style="--hue: 40">
+              <i class="fa-solid fa-building gallery__scene-icon" aria-hidden="true"></i>
+              <span>Примарне містечко</span>
+            </div>
+          </figure>
+          <figure class="gallery__item gallery__item--tall reveal">
+            <div class="gallery__scene gallery__scene--race" style="--hue: 20">
+              <i class="fa-solid fa-horse gallery__scene-icon" aria-hidden="true"></i>
+              <span>Кінний перегон</span>
+            </div>
+          </figure>
+        </div>
+        <p class="gallery__note reveal">
+          <i class="fa-solid fa-circle-check icon icon--inline" aria-hidden="true"></i>
+          Замініть placeholder-зображення на скріншоти з вашої гри
+        </p>
+      </div>
+    </section>
+
+    <section class="section quote">
+      <div class="container reveal">
+        <div class="quote__icon-wrap">
+          <i class="fa-solid fa-quote-left icon icon--quote" aria-hidden="true"></i>
+        </div>
+        <blockquote class="quote__block">
+          <p>«У цьому світі або ти стріляєш першим, або читаєш надпис на своєму хресті.»</p>
+          <cite>
+            <i class="fa-solid fa-mug-saucer icon icon--cite" aria-hidden="true"></i>
+            Старий Jack, бармен салуну
+          </cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section download" id="download">
+      <div class="container">
+        <div class="download__box reveal">
+          <div class="download__content">
+            <span class="section__label">
+              <i class="fa-solid fa-horse-head icon icon--label" aria-hidden="true"></i>
+              Готовий до пригод?
+            </span>
+            <h2 class="section__title">Saddle up, partner</h2>
+            <p>Завантаж гру безкоштовно та почни свою легенду на Дикому Заході вже сьогодні.</p>
+            <div class="download__buttons">
+              <a href="#" class="btn btn--primary btn--large">
+                <i class="fa-brands fa-windows icon" aria-hidden="true"></i>
+                Завантажити для Windows
+              </a>
+              <a href="#" class="btn btn--secondary btn--large">
+                <i class="fa-brands fa-steam icon" aria-hidden="true"></i>
+                Wishlist на Steam
+              </a>
+            </div>
+            <div class="download__meta">
+              <span><i class="fa-solid fa-check icon icon--meta" aria-hidden="true"></i> Версія 0.9</span>
+              <span><i class="fa-solid fa-hard-drive icon icon--meta" aria-hidden="true"></i> ~2.4 GB</span>
+              <span><i class="fa-brands fa-windows icon icon--meta" aria-hidden="true"></i> Windows 10/11</span>
+            </div>
+          </div>
+          <div class="download__badge">
+            <div class="icon-ring icon-ring--lg">
+              <i class="fa-brands fa-unity icon icon--xl" aria-hidden="true"></i>
+            </div>
+            <span>Made with</span>
+            <strong>Unity</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">
+          <i class="fa-solid fa-compass icon icon--footer" aria-hidden="true"></i>
+          Дикий Захід
+        </span>
+        <p>© 2026. Всі права захищені.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#" aria-label="Discord">
+          <i class="fa-brands fa-discord icon" aria-hidden="true"></i>
+          <span>Discord</span>
+        </a>
+        <a href="#" aria-label="YouTube">
+          <i class="fa-brands fa-youtube icon" aria-hidden="true"></i>
+          <span>YouTube</span>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <i class="fa-brands fa-x-twitter icon" aria-hidden="true"></i>
+          <span>Twitter / X</span>
+        </a>
+        <a href="#" aria-label="Підтримка">
+          <i class="fa-solid fa-headset icon" aria-hidden="true"></i>
+          <span>Підтримка</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
